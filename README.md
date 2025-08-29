@@ -1,22 +1,23 @@
+
 # Palindrome Breakdown 🧩
 
-Latihan 1 dari tantangan logika JavaScript: **Cek apakah suatu kata atau kalimat adalah palindrome**.
+This is **Exercise 1** from the JavaScript logic challenge: **Check if a word or sentence is a palindrome**.
 
-> Palindrome = dibaca sama dari depan & belakang.  
-> Contoh: `katak`, `kasur rusak`, bahkan `"A man, a plan, a canal: Panama"`
+> **Palindrome** = a word or sentence that reads the same forwards and backwards.  
+> Examples: `katak`, `kasur rusak`, and `"A man, a plan, a canal: Panama"`.
 
-## 🧠 Yang Dipelajari
+## 🧠 Key Learnings
 
-- Gunakan `.split("")`, `.reverse()`, `.join("")` untuk membalik string
-- Pakai `.toLowerCase()` agar pengecekan tidak sensitif terhadap huruf kapital
-- Bersihin input dengan `.replace(/[^a-z0-9]/g, '')` supaya spasi dan simbol gak ganggu
+- Use `.split("")`, `.reverse()`, `.join("")` to reverse a string efficiently.
+- Apply `.toLowerCase()` to make the check case-insensitive.
+- Clean the input using `.replace(/[^a-z0-9]/g, '')` to remove spaces and non-alphanumeric characters.
 
-## 🔍 Contoh Kode
+## 🔍 Code Example
 
 ```js
-function isPalindrome(kata) {
-  kata = kata.toLowerCase().replace(/[^a-z0-9]/g, '');
-  return kata === kata.split('').reverse().join('');
+function isPalindrome(word) {
+  word = word.toLowerCase().replace(/[^a-z0-9]/g, '');
+  return word === word.split('').reverse().join('');
 }
 
 console.log(isPalindrome("katak")); // true
@@ -26,12 +27,12 @@ console.log(isPalindrome("rusak")); // false
 
 ---
 
-📌 Penjelasan
-- split('') = ubah string jadi array karakter
-- reverse() = balik urutan array
-- join('') = gabung lagi jadi string
-- toLowerCase() = biar huruf kapital gak ngaruh
-- replace(/[^a-z0-9]/g, '') = hapus karakter aneh (simbol, spasi, dll)
+📌 **Explanation**
+- `split('')` = converts the string into an array of characters
+- `reverse()` = reverses the order of the array
+- `join('')` = merges the array back into a string
+- `toLowerCase()` = ensures the comparison is case-insensitive
+- `replace(/[^a-z0-9]/g, '')` = removes unwanted characters such as symbols and spaces
 
->Dibuat sebagai bagian dari latihan logika harian.
->Ditulis dengan gaya santai biar belajar gak tegang 😎
+> Developed as part of my daily coding logic challenge.  
+> Written in a clean and beginner-friendly style for clarity.
